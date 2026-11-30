@@ -28,7 +28,7 @@
   const icon = item => `<img class="item-icon" src="${escape(item.image)}" alt="" loading="lazy">`;
   const crumb = text => `<div class="breadcrumb"><a href="#inicio">Início</a><span>›</span>${text}</div>`;
   const card = item => `<a class="item-card" href="#${item.id}"><span class="item-art">${icon(item)}</span><small>${escape(item.type)}</small><strong>${escape(item.name)}</strong><span>Ver item e obtenção →</span></a>`;
-  const overviewLinks = `<div class="subnav"><a href="#primeiros-passos">Primeiros passos</a><a href="#sobrevivencia">Sobrevivência</a><a href="#mundo">Biomas</a><a href="#camadas">Cavernas</a><a href="#vilarejos">Vilarejos</a><a href="#chefes">Chefes</a><a href="#construcao-guia">Construção</a><a href="#biomas45">Biomas e cores</a><a href="#novidades27">Mapa e diário</a><a href="#menu">Menu do jogo</a><a href="#criacao">Criação</a></div>`;
+  const overviewLinks = `<div class="subnav"><a href="#primeiros-passos">Primeiros passos</a><a href="#sobrevivencia">Sobrevivência</a><a href="#mundo">Biomas</a><a href="#camadas">Cavernas</a><a href="#vilarejos">Vilarejos</a><a href="#chefes">Chefes</a><a href="#construcao-guia">Construção</a><a href="#biomas45">Biomas e cores</a><a href="#pantano">Pântano</a><a href="#castelos">Castelos e masmorras</a><a href="#pesca">Pesca</a><a href="#animais">Animais e montarias</a><a href="#combate">Combate</a><a href="#mapa-diario">Mapa e diário</a><a href="#mundo-vivo">Mundo vivo</a><a href="#interface">Mundos e opções</a><a href="#celular">Celular (Android)</a><a href="#menu">Menu do jogo</a><a href="#receitas">Criação</a></div>`;
   function showCurrent() { landing.hidden = true; page.hidden = false; }
   function copyElement(el) {
     const clone = el.cloneNode(true);
