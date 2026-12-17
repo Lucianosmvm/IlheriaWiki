@@ -6,6 +6,8 @@ Wiki do jogo publicada pelo GitHub Pages a partir da branch `main` deste reposit
 - `wiki.css` e `wiki.js`: apresentação, navegação, busca e consulta de itens e receitas.
 - `refresh-layout.cjs`: aplica o layout a uma nova exportação sem perder os dados do jogo.
 
+O exportador fica no projeto do jogo (`WikiExport.Run`); as capturas da galeria vêm de `shots/wiki`.
+
 Para atualizar o conteúdo a partir de uma wiki exportada pelo projeto Unity:
 
 ```sh

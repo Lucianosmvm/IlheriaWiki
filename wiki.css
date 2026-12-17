@@ -12,3 +12,5 @@
 
 [data-anchor]{scroll-margin-top:115px}.detail-content .recipe{justify-content:center}.detail-content .recipe .chip{flex-direction:column;background:none;border:0;text-align:center;gap:6px;min-width:80px;font-size:12px;padding:8px}.detail-content .recipe .chip img{width:42px;height:42px;max-width:42px;max-height:42px}.wide-table{min-width:720px}.table-hint{display:none}@media(max-width:760px){[data-anchor]{scroll-margin-top:15px}.table-hint{display:block;margin:10px 0}.detail-content .recipe .chip{min-width:65px;padding:5px}}
 .detail-content .recipe .chip{width:90px;max-width:90px;min-width:0;overflow-wrap:anywhere}@media(max-width:480px){.detail-content .recipe .chip{width:75px;max-width:75px}}
+
+.guide-body table:not(.wide-table) :is(th,td):first-child{overflow-wrap:break-word;word-break:normal}
