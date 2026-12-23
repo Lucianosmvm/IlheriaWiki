@@ -14,7 +14,7 @@ const mockup = path.join(__dirname, '..', 'shots', 'mockups', 'wiki', 'wiki-prop
 const existing = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 const version = content.match(/id="versao">([^<]+)</)?.[1] || '';
 const shot = caption => content.match(new RegExp('src="([^"]+)" alt="' + caption))?.[1];
-const landscape = shot('Uma base com casa de madeira') || source.match(/data-hero src="([^"]+)"/)?.[1]
+const landscape = shot('Casa com horta') || source.match(/data-hero src="([^"]+)"/)?.[1]
   || existing.match(/data-hero src="([^"]+)"/)?.[1]
   || (fs.existsSync(mockup) ? fs.readFileSync(mockup, 'utf8').match(/const landscape='([^']+)'/)?.[1] : '') || '';
 const link = (id, label, icon) => `<a href="#${id}">${icon ? `<img src="${sprite(icon)}" alt="">` : ''}<span>${label}</span></a>`;
